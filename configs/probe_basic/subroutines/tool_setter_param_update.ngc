@@ -13,6 +13,10 @@ o<tool_setter_param_update> sub
   #<breakage_tolerance_3037> = #11
   #<user_setter_1_3038> = #12
   #<user_setter_2_3039> = #13
+  (defaults supplied so this sub still runs against a UI that predates these fields)
+  #<spindle_nose_auto_position_3040> = #14   (=0)
+  #<spindle_nose_x_offset_3041> = #15        (=0)
+  #<spindle_nose_y_offset_3042> = #16        (=0)
 
   #3004 = #<fast_probe_fr_3004>
 
@@ -39,6 +43,12 @@ o<tool_setter_param_update> sub
   #3038 = #<user_setter_1_3038>
 
   #3039 = #<user_setter_2_3039>
+
+  #3040 = #<spindle_nose_auto_position_3040>
+
+  #3041 = #<spindle_nose_x_offset_3041>
+
+  #3042 = #<spindle_nose_y_offset_3042>
 
 o<tool_setter_param_update> endsub [1]
 

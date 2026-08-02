@@ -44,6 +44,34 @@ Tool Touch Off Parameter Settings
 
    |
 
+   .. rubric:: Spindle Nose Probe Auto Position
+
+   By default the ``PROBE SPINDLE NOSE ZERO`` button probes straight down from
+   wherever the spindle currently is, so you must jog over the tool setter
+   platter yourself before pressing it.
+
+   ``Auto Position`` changes that. Set it to ``1`` and the routine first travels
+   to the ``G30`` position, then probes. Set it to ``0`` (the default) to keep
+   the original behaviour.
+
+   ``G30 X Offset`` and ``G30 Y Offset`` are added to the ``G30`` coordinates
+   during that move. They exist because on many machines the point you want the
+   *spindle nose* over is not the point you want a *tool tip* over - the setter
+   is often mounted so the tool touch off position sits clear of the spindle
+   nose, or the nose is larger than the setter platter. Leave both at ``0`` if
+   the ``G30`` position already puts the spindle nose over the platter.
+
+   The move is ordered Z up to machine zero, then XY, then Z down to the ``G30``
+   Z height, so the spindle retracts before traversing.
+
+   .. warning::
+      Auto Position uses ``G53`` moves and therefore requires the machine to be
+      homed. Verify the path is clear the first time you use it - the offsets
+      are machine specific and an incorrect value will drive the spindle nose
+      to the wrong place.
+
+   |
+
    2. Select the if Tool Diameter Offset will be used.  This feature will automatically offset the probing position by 1/2 of the tools stored diameter in the tool table.  the direction the tool will move in relation to the ToolSetter platter is determined by the Tool Offset Direction Buttons in the parameter setting section.  This feature can be useful when measuring tools that are larger than the platter of the tool setter, such as facemills etc.
 
       .. image:: images/mill/toolsetter_page_doc_image_1.png

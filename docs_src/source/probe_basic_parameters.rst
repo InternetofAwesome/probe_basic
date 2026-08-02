@@ -178,6 +178,18 @@ Probe Basic Parameters
      - Tool Setting
      - Persistent
      - User Setting 2 Tool Setter
+   * - 3040
+     - Tool Setting
+     - Persistent
+     - Spindle nose probe auto position, 0 = disabled (default), 1 = travel to G30 before probing
+   * - 3041
+     - Tool Setting
+     - Persistent
+     - X offset applied to the G30 position when auto positioning for the spindle nose probe
+   * - 3042
+     - Tool Setting
+     - Persistent
+     - Y offset applied to the G30 position when auto positioning for the spindle nose probe
    * - 3973
      - ATC Tool Change
      - Persistent
